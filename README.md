@@ -175,7 +175,7 @@ new Blokbay(secretKey, {
 
 ## Test it
 
-There is no test mode with fake money: in the dashboard, **Create a 1 $ test payment** creates a real payment to your own wallet (`test: true`). Pay it on Polygon or Base, where the network cost is a few cents, to see the whole flow, webhook included.
+Turn on **Test mode** in the dashboard ([Payments on your site](https://blokbay.com/dashboard/gateway), off by default, 24 hours): payments created with your API keys have no address or QR code, a **Simulate payment** button on the payment page sends your webhook `payment.paid` with `test: true`, and no money moves. While it is on, real orders can also be marked as paid without any payment, so turn it off before real sales. Split payments and invoices stay real. You can also use **Create a 1 $ test payment**, a real payment to your own wallet (`test: true`): pay it on Polygon or Base, where the network cost is a few cents.
 
 ## Links
 
