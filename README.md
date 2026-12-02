@@ -1,5 +1,7 @@
 # Blokbay: crypto payment gateway for Node.js (Bitcoin, USDT, USDC, ETH)
 
+> **Decentralized crypto payment gateway** by [Blokbay](https://blokbay.com/crypto-payment-gateway): non-custodial, each payment is settled on the blockchain and goes straight to your own wallet, never to a Blokbay wallet. The 1% fee is withheld in the same transaction.
+
 Official JavaScript client for the [Blokbay payments API](https://blokbay.com/docs/api). Accept crypto payments on your own website in a few lines: create a payment, redirect your customer to the hosted payment page, receive a signed webhook when the payment is confirmed on the network.
 
 - **Coins**: BTC, USDC, USDT and ETH. USDC on Ethereum, Polygon, BNB Chain, Base and Arbitrum; USDT on Ethereum, Polygon, BNB Chain and Arbitrum; ETH on Ethereum.
